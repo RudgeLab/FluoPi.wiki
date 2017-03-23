@@ -5,3 +5,4 @@ Also is possible use it as a transilluminator, recording images with raspicam or
 
 [[https://github.com/synbiouc/raspiscope-wiki/blob/master/Images/scope_photo.jpg]]
 
+[[Images/scope_photo.jpg]]
