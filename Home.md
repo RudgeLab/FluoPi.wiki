@@ -2,7 +2,7 @@
 
 ## **Introduction**
 
-FluoPi is a project funded by the OpenPlant synthetic biology center (Cambridge). We are a team of scientists and engineers from Universidad Catolica de Chile (<a href="https://federicilab.org/">Fernan Federici</a>,<a href="https://rudge-lab.org/">Tim Rudge</a>,<a href="http://keymerlab.nl/www/?page_id=26">Juan Keymner</a>, Isaac Nuñez, and Tamara Matute), <a href="www.backyardbrains.cl">Backyard Brains Chile</a> (Tim Marzullo and Roberto Pellizzari). The scope is designed to take timelapse images of fluorescence at macroscopic scale, from individual colony level to whole petri dishes (plates). Using consumer materials and LEDs, combined with new fluorescent proteins, the system can image at least 3 colors of fluorescence without changing filters. 
+FluoPi is a project funded by the OpenPlant synthetic biology center (Cambridge). We are a team of scientists and engineers from Universidad Catolica de Chile (<a href="https://federicilab.org/">Fernan Federici</a>,<a href="https://rudge-lab.org/">Tim Rudge</a>,<a href="http://keymerlab.nl/www/?page_id=26">Juan Keymner</a>, Isaac Nuñez, and Tamara Matute), <a href="http://www.backyardbrains.cl">Backyard Brains Chile</a> (Tim Marzullo and Roberto Pellizzari). The scope is designed to take timelapse images of fluorescence at macroscopic scale, from individual colony level to whole petri dishes (plates). Using consumer materials and LEDs, combined with new fluorescent proteins, the system can image at least 3 colors of fluorescence without changing filters. 
 Also is possible use it as a blue light transilluminator (e.g. to see electrophoresis gel), recording images with raspicam or a cellphone camera.
 
 [[Images/scope_photo.jpg]]
