@@ -1,1 +1,0 @@
-The notebooks in Examples/ contain explanations of the functions in the module fluopi for analysis and visualization of data.
