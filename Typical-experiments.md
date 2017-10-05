@@ -9,5 +9,5 @@ Get plasmids from Addgene and prepare samples following any of our protocols fro
 * #### Custom experimentation  
  Of course, you can use your own experimental resources and protocols.
 
-* #### Sample data  
+* #### Example test data for analysis
   Finally, you can use image examples from  [OSF](https://osf.io/dy6p2/). This is especially useful to perform tests, figure out what to expect from experimentation and teach.
