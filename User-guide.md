@@ -7,7 +7,8 @@ Building the **FluoPi** does not require any special abilities; just access to a
 2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
 3. [Set up the Raspberry Pi and the camera](#set-up-raspberry-pi-and-camera)
 4. [Test the LEDs](#fluopi-test)
-After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in [image acquisition](#image-acquisition)
+
+After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in [image acquisition](#image-acquisition).
 
 We also developed genetic resources to perform experiments and a python code to manage and analyze the data (e.g. timelapse of growing colonies):
 
