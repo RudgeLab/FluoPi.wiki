@@ -3,21 +3,21 @@ Building the **FluoPi** does not require any special abilities; just access to a
 
 ## General Pipeline
 
-1. [Clone the github repository](#1.-cloning-the-repository) on your computer
+1. [Clone the github repository](#cloning-the-repository) on your computer 
 2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
-3. [Set the Raspberry Pi and the camera](#set-the-raspberry-pi-and-camera)
+3. [Set the Raspberry Pi and the camera](#set-raspberry-pi-and-camera)
 4. Perform [equipment test](#fluopi-test)
 After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in [image acquisition](#image-acquisition)
 
 We also developed genetic resources to perform experiments and a python code to manage and analyze the data (e.g. timelapse of growing colonies):
 
-5. [Perform experiment](#performing-experimentation-and-data-acquisition) with the described biological material or with your own resources.  
+5. [Perform experiment](#performing-experimentation) with the described biological material or with your own resources.  
   * [Image acquisition](#image-acquisition)
   * [Move images](#move-images) 
 6. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
 7. [Perform analysis](#analysing-the-data)
 
-## 1. Cloning the repository
+## <a name="cloning-the-repository"></a>1. Cloning the repository
 Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer (or the RaspberryPi) by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git).
 
 Hardware_control contain all the files to control the equipment (e.g. to run timelapses).
@@ -25,7 +25,7 @@ Hardware_control contain all the files to control the equipment (e.g. to run tim
 All the other files (_fluopi_ module, jupyter notebooks, etc) are not necessary to be on the Pi because the images are taken with the FluoPi. You can transfer the images to your computer or laptop to perform the analysis on it.
 
 
-## 2. Hardware assembly
+## <a name="assemble-the-hardware"></a>2. Hardware assembly
 ### Getting the materials and pieces
  * Get all the materials necessary to assemble the equipment, which are listed in the file [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf) (last page - “Bill of materials” table)
 
@@ -46,7 +46,7 @@ All the other files (_fluopi_ module, jupyter notebooks, etc) are not necessary 
 ### Assemble the device
 Construct the device following assembly steps from [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf)  or follow step-by-step guidelines at [docubricks](http://docubricks.com/viewer.jsp?id=701517893260717056)
 
-## 3. Set the Raspberry Pi and camera
+## <a name="set-raspberry-pi-and-camera"></a>3. Set the Raspberry Pi and camera
 
  * Get a raspberry pi  
    * If you didn't buy a SD card with _noobs_ operating system pre-installed, download and install it following the instructions [here](https://www.raspberrypi.org/documentation/installation/noobs.md)
@@ -81,7 +81,7 @@ We also developed some simple code for hardware control and image acquisition wh
  * The preview doesn’t work: make sure camera is “Enable” on _interfaces_
  * Timelapse.py doesn’t work: make sure you have installed or actualized the [camera python library][python library]
 
-## 4. FluoPi test
+## <a name="fluopi-test"></a>4. FluoPi test
 As you have the hardware and software ready you should be able to manage the LEDs manually (i.e. with the switch) and digitally (i.e. with the code):
 
 #### _Manual_
@@ -94,7 +94,7 @@ open a terminal and use `cd` to go to the folder where you have the ‘hardware 
 Note: Make sure you have the cables connected in the correct _pin_ (i.e. negative -black- cable on position 30  and positive -red- cable on position 29)
 ![GPIO RP3](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/GPIO.png)
 
-## 5. Performing experiments and data acquisition
+## <a name="performing-experimentation"></a>5. Performing experiments and data acquisition
 
 ### Experimentation
 * #### Available biological resources  
@@ -137,7 +137,7 @@ create a folder to store the images
 
  * To remote/inline data transfer it is possible to move the files through a wifi connection by establishing a _ssh_ connection or using softwares such as [team viewer](https://pages.teamviewer.com/published/raspberrypi/)
 
-## **6. Set the Jupiter notebook and _fluopi_ module**
+## <a name="set-the-jupiter-notebook-and-fluopi-module"></a>6. Set the Jupiter notebook and _fluopi_ module
 
 ### Tutorial and examples: 
 There is a lot of material on how to use the jupyter notebook, here is a [github guide](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#programming-and-computer-science)
@@ -157,12 +157,12 @@ but if you have _pip_ installation available, you should be capable to do it by 
 _windows_  
 * open a terminal (init/execute/cmd)
 * in the terminal go to the path where the notebooks were downloaded, then execute the _jupyter_ by just typing in the terminal: `jupyter notebook`
-![executing jupyter](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/'Execute jupyter.png')
+![executing jupyter](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/execute_jupyter.png)
 
 The _Jupyter_ should be open in a new tab of your default explorer system, here you can go through the folders and open the notebooks by a simple click on them.
 ![jupyter explorer](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/open_notebooks.png)
 
-## **7. Analysing the data**
+## <a name="analysing-the-data"></a>7. Analysing the data
 
 ### Explore the data and the fluopi module
 We encourage you to use the jupyter notebooks to explore the _fluopi_ module functions and to figure out how to analyze the data. Jupyter notebooks are especially useful to explore parameters values required by the functions or the data to be used.
