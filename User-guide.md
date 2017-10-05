@@ -11,7 +11,7 @@ After this, the equipment should be ready to take images (e.g. to see electropho
 
 We also developed genetic resources to perform experiments and a python code to manage and analyze the data (e.g. timelapse of growing colonies):
 
-5. [Perform experimentation](#performing-experimentation-and-data-acquisition) with the described biological material or with your own resources.  
+5. [Perform experiment](#performing-experimentation-and-data-acquisition) with the described biological material or with your own resources.  
   * [Image acquisition](#image-acquisition)
   * [Move images](#move-images) 
 6. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
@@ -20,12 +20,12 @@ We also developed genetic resources to perform experiments and a python code to 
 ## 1. Cloning the repository
 Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer (or the RaspberryPi) by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git).
 
-Hardware_control contain all the files to control the equipment (e.g. to run timelapses) and have to be on your Raspberry Pi.
+Hardware_control contain all the files to control the equipment (e.g. to run timelapses).
 
-All the other files (_fluopi_ module, jupyter notebooks, etc)  are not necessary to be on the Pi because the typical way of work is to take the images with the FluoPi, transfer the images to your computer or laptop and perform the analysis on it.
+All the other files (_fluopi_ module, jupyter notebooks, etc) are not necessary to be on the Pi because the images are taken with the FluoPi. You can transfer the images to your computer or laptop to perform the analysis on it.
 
 
-## 2. Assemble the hardware
+## 2. Hardware assembly
 ### Getting the materials and pieces
  * Get all the materials necessary to assemble the equipment, which are listed in the file [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf) (last page - “Bill of materials” table)
 
@@ -36,16 +36,15 @@ All the other files (_fluopi_ module, jupyter notebooks, etc)  are not necessary
    * Amber Ac - 3mm - 300x300 mm.dxf 	
    * Blue Ac - 3mm - 300x300 mm.dxf 	
 
- * Cut diffusing paper (tracing paper)  using the file:  
-   *paper Diffusor - 300x300 mm.dxf
+ * Cut diffuser paper (tracing paper) using the file:  
+   *paper Diffuser - 300x300 mm.dxf
  	
- * Print the 3D pieces from the file _"Hardware_design_files\3D\Readytoprint\Fluopi - All 3D print parts.stl"_. This is ready to print file, then you only need to open it on your 3D printer software and sent it to print.
+ * Print the 3D pieces from the file _"Hardware_design_files\3D\Readytoprint\Fluopi - All 3D print parts.stl"_. This is a ready to print file.
 
- * Fabricate PCB from files located at PCB folder and assemble/solder electronic components following steps from [docubricks](http://docubricks.com/viewer.jsp?id=701517893260717056)
+ * Fabricate the PCB from files located at PCB folder and assemble/solder electronic components following steps from [docubricks](http://docubricks.com/viewer.jsp?id=701517893260717056)
 
-### Assembly the device
+### Assemble the device
 Construct the device following assembly steps from [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf)  or follow step-by-step guidelines at [docubricks](http://docubricks.com/viewer.jsp?id=701517893260717056)
-
 
 ## 3. Set the Raspberry Pi and camera
 
