@@ -5,8 +5,8 @@ Building the **FluoPi** does not require any special abilities; just access to a
 
 1. [Clone the github repository](#cloning-the-repository) on your computer 
 2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
-3. [Set the Raspberry Pi and the camera](#set-raspberry-pi-and-camera)
-4. Perform [equipment test](#fluopi-test)
+3. [Set up the Raspberry Pi and the camera](#set-up-raspberry-pi-and-camera)
+4. [Test the LEDs](#fluopi-test)
 After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in [image acquisition](#image-acquisition)
 
 We also developed genetic resources to perform experiments and a python code to manage and analyze the data (e.g. timelapse of growing colonies):
@@ -62,7 +62,7 @@ Construct the device following assembly steps from [Assembly Instructions.pdf](h
 ### Using the camera
 There is a lot of options to control the camera:
 
- * You can manage the camera directly in the command-line with  `_raspistill_`. [Here](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) is a complete documentation of camera instructions and commands to set the image capture.
+ * You can manage the camera directly in the command-line with  `raspistill`. [Here](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) is complete documentation of camera instructions and commands to set the image capture.
 
  * To use the camera on python scripts (e.g. timelapse programming) there is a [python interface library to manage the camera][python library]. We use that library to built our codes and you can develop your own codes based on the library too.
 
@@ -81,7 +81,7 @@ We also developed some simple code for hardware control and image acquisition wh
  * The preview doesn’t work: make sure camera is “Enable” on _interfaces_
  * Timelapse.py doesn’t work: make sure you have installed or actualized the [camera python library][python library]
 
-## <a name="fluopi-test"></a>4. FluoPi test
+## <a name="fluopi-test"></a>4. Test the illumination system
 As you have the hardware and software ready you should be able to manage the LEDs manually (i.e. with the switch) and digitally (i.e. with the code):
 
 #### _Manual_
