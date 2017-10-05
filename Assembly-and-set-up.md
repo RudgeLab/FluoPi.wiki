@@ -8,4 +8,4 @@ Building the **FluoPi** does not require any special abilities; just access to a
 3. [Set up the Raspberry Pi and the camera](#set-up-raspberry-pi-and-camera)
 4. [Test the LEDs](#fluopi-test)
 
-After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in the [User guide].
+After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in the [[User guide]].
