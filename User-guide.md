@@ -170,11 +170,11 @@ We encourage you to use the jupyter notebooks to explore the _fluopi_ module fun
 
 There are proper _docstring_ documentation **put link** of the _fluopi_ module, where you can see the whole list of functions and read about them. Also, you can see specific function documentation directly with the _help_ in a python terminal or jupyter notebook.
 
- e.g.
-<pre><code> from fluopi import analysis as flua
- ?flua.get_im_data
-</code></pre>
-
+ **e.g.**
+```python
+from fluopi import analysis as flua
+?flua.get_im_data
+```
 ### Make analysis scripts
 Once you have defined some desired analysis it is recommended to write specific scripts to perform them at once. This approach consumes fewer computer resources and could let you analyze different sets of data in a faster way. There is a lot of python text editors - such as [spyder](https://pythonhosted.org/spyder/) - which can be useful to write scripts.
 
