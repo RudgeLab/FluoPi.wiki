@@ -3,7 +3,7 @@ Built the **FluoPi** not requires any special abilities but access to a _3D prin
 
 ## General Pipeline
 The general view to built and set the device is as it:
-1. [Clone the github repository](#1.cloning-the-repository) on your computer
+1. [Clone the github repository](#1.-cloning-the-repository) on your computer
 2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
 3. [Set the Raspberry Pi and the camera](#set-the-raspberry-pi-and-camera)
 4. Perform [equipment test](#fluopi-test)
@@ -17,7 +17,7 @@ We also developed genetic biological resources to perform experimentation and a 
 6. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
 7. [Perform analysis](#analysing-the-data)
 
-## 1.Cloning the repository
+## 1. Cloning the repository
 Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer (or the RaspberryPi) by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git).
 
 Hardware_control contain all the files to control the equipment (e.g. to run timelapses) and have to be on your Raspberry Pi.
@@ -51,34 +51,36 @@ Construct the device following assembly steps from [Assembly Instructions.pdf](h
 
  * Get a raspberry pi  
    * If you didn't  buy a SD card with _noobs_ operating system pre-installed, download and install it following the instructions [here](https://www.raspberrypi.org/documentation/installation/noobs.md)
- * Connect the camera with the **raspberry pi off**
  * Enable the camera  
    * turn on the raspberry pi by plugging it
    * go to init/interfaces/ and turn “Enable camera” ![Enable raspberry camera](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/cam_enable.tif)
 
-Turn off the raspberry pi and connect the camera (always TURN OFF before you connect or disconnect the camera!) 
+ * Turn off the raspberry pi and connect the camera (always TURN OFF before you connect or disconnect the camera!) 
 ![proper camera connection](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/camera_connection.jpg)
-perform a test with the camera: open a terminal and write
-`raspistill -t 0`
-this will start a preview. to stop it you have to press _ctrl+c_
+ * Perform a camera test:  
+   open a terminal and write `raspistill -t 0`. This will start a preview. To stop it you have to press `_ctrl+c_`
 
+### Using the camera
 There is a lot of options to control the camera:
 
-You can manage the camera directly in the command-line with  _raspistill_, here (https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) is a complete list of camera instructions and commands to set the image capture.
+ * You can manage the camera directly in the command-line with  `_raspistill_`. [Here](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) is a complete documentation of camera instructions and commands to set the image capture.
 
-To use the camera on python scripts (e.g. timelapse programming) there is a [python interface library to manage the camera](https://www.raspberrypi.org/documentation/usage/camera/python/README.md). We use that library to built our codes and you can develop your own codes based on the library too.
-Also, there are special modules to control the camera. [Here](https://www.raspberrypi.org/magpi/issues/essentials_camera_v1/) is one of the most popular.
+ * To use the camera on python scripts (e.g. timelapse programming) there is a [python interface library to manage the camera](https://www.raspberrypi.org/documentation/usage/camera/python/README.md). We use that library to built our codes and you can develop your own codes based on the library too.
 
-We also developed some simple code for hardware control and image acquisition which are available on [github](https://github.com/SynBioUC/FluoPi/tree/master/Hardware_control)
-`turnON.py`  → turn ON the LEDs
-`turnOFF.py` → turn OFF the LEDs
+ * Also, there are special modules to control the camera. [Here](https://www.raspberrypi.org/magpi/issues/essentials_camera_v1/) is one of the most popular.
+
+### _Ready to use_ code
+We also developed some simple code for hardware control and image acquisition which are available on [github](https://github.com/SynBioUC/FluoPi/tree/master/Hardware_control).
+`turnON.py`  → turn ON the LEDs  
+`turnOFF.py` → turn OFF the LEDs  
 `timelapse.py` → perform timelapses image capture
 
 
 **_troubleshooting_**:
--.when the camera is connected the raspberry doesn’t init: probably the camera is broken you need a new one. Make sure you are using the proper cable.
-- the preview doesn’t work: make sure camera is “Enable” on _interfaces_
-- timelapse.py doesn’t work: make sure you have actualized the [camera python library](https://www.raspberrypi.org/documentation/usage/camera/python/README.md)
+
+ * When the camera is connected the raspberry doesn’t init: probably the camera is broken you need a new one. Make sure you are using the proper cable.
+ * The preview doesn’t work: make sure camera is “Enable” on _interfaces_
+ * Timelapse.py doesn’t work: make sure you have actualized the [camera python library](https://www.raspberrypi.org/documentation/usage/camera/python/README.md)
 
 ## 4. FluoPi test
 As you have the hardware and software ready you should be able to manage the LEDs manually (i.e. with the switch) and digitally (i.e. with the code):
@@ -96,41 +98,43 @@ Note: Make sure you have the cables connected in the correct _pin_ (i.e. negativ
 ## 5. Performing experimentation and data acquisition
 
 ### Experimentation
-Available biological resources
+* #### Available biological resources  
 Get plasmids from Addgene and prepare samples following any of our protocols from: 
-dx.doi.org/10.17504/protocols.io.jsfcnbn
-dx.doi.org/10.17504/protocols.io.jsecnbe
-dx.doi.org/10.17504/protocols.io.jsucnew
+  * dx.doi.org/10.17504/protocols.io.jsfcnbn
+  * dx.doi.org/10.17504/protocols.io.jsecnbe
+  * dx.doi.org/10.17504/protocols.io.jsucnew
 
-Custom experimentation
-Of course, you are able to use your own experimental resources and protocols.
-Sample data
-Finally, you can use images examples which you can download as a zip from  [OSF](https://osf.io/dy6p2/). This is especially useful to perform tests, figure out what to expect from experimentation or to teach.
+* #### Custom experimentation  
+ Of course, you are able to use your own experimental resources and protocols.
+
+* #### Sample data  
+  Finally, you can use images examples which you can download as a zip from  [OSF](https://osf.io/dy6p2/). This is especially useful to perform tests, figure out what to expect from experimentation or to teach.
 
 ### image acquisition
 #### simple images
-To take images you should follow this steps:
-make sure you have all the stuff connected (camera cable, led control cable, HDMI cable to a screen, and power supply inputs)
-turn on the raspberry pi
-put the sample over the transilluminator
-turn the LEDs on (digitally)
-start a preview (type on the command-prompt: raspistill -t 0)
-set the desired height of the camera with the knob (loose a bit the knob -> move the camera  → tighten the knob)
-Set the focus with the camera wheel
-stop the preview with ctrl+c
-try different camera settings until you agree (e.g. raspistill -t 0 -awbg 1,1 -ISO 200 -ss 50000).
-to capture images include the -o command (e.g.  raspistill -awbg 1,1 -ISO 200 -ss 50000 -o image_name.tif)
+To take images you should follow this steps:  
+ * make sure you have all the stuff connected (camera cable, led control cable, HDMI cable to a screen, and power supply inputs)
+ * turn on the raspberry pi
+ * put the sample over the transilluminator
+ * turn the LEDs on (digitally)
+ * start a preview (type on the command-prompt: raspistill -t 0)
+ * set the desired height of the camera with the knob (loose a bit the knob -> move the camera  → tighten the knob) 
+ * Set the focus with the camera wheel
+ * stop the preview with ctrl+c
+ * try different camera settings until you agree (e.g. raspistill -t 0 -awbg 1,1 -ISO 200 -ss 50000).
+ * to capture images include the -o command (e.g.  raspistill -awbg 1,1 -ISO 200 -ss 50000 -o image_name.tif)
+
 #### timelapse
-Find proper camera settings following the previous procedure. It’s recommended perform this task with a _sample of calibration_ (e.g. a previously grown plate with colonies of a strain expressing GFP if you want to run a timelapse of this bacterias). You should give a fixed values at least to the ISO, the white balance (-awbg) and the exposure time(-ss) to have consistency in the obtained data.
-Open timelapse.py file and type the defined values in the proper spaces and save the changes.
+ * Find proper camera settings following the previous procedure. It’s recommended perform this task with a _sample of calibration_ (e.g. a previously grown plate with colonies of a strain expressing GFP if you want to run a timelapse of this bacterias). You should give a fixed values at least to the ISO, the white balance (-awbg) and the exposure time(-ss) to have consistency in the obtained data.
+ * Open timelapse.py file and type the defined values in the proper spaces and save the changes.
 create a folder to store the images
-execute the script by writing in the command prompt `python timelapse.py arg1 arg2 arg3 arg4` where `arg1 = folder name`, `arg2 = images prefix name`, `arg3 = time step size`,`arg4 = number of time steps`
-check in the folder explorer if the images are being properly saved.
+ * Execute the script by writing in the command prompt `python timelapse.py arg1 arg2 arg3 arg4` where `arg1 = folder name`, `arg2 = images prefix name`, `arg3 = time step size`,`arg4 = number of time steps`
+ * check in the folder explorer if the images are being properly saved.
 
 ### Move images
-You can get the images using a USB storage device, but it is not recommended to connect and disconnect stuff on the Raspberry Pi USB ports meanwhile you are running a timelapse (it can generate undesired movement on your experiment).
+ * You can get the images using a USB storage device, but it is not recommended to connect and disconnect stuff on the Raspberry Pi USB ports meanwhile you are running a timelapse (it can generate undesired movement on your experiment).
 
-To remote/inline data transfer it is possible to move the files through a wifi connection by establishing a _ssh_ connection or using softwares such as [team viewer](https://pages.teamviewer.com/published/raspberrypi/)
+ * To remote/inline data transfer it is possible to move the files through a wifi connection by establishing a _ssh_ connection or using softwares such as [team viewer](https://pages.teamviewer.com/published/raspberrypi/)
 
 ## **6. Set the Jupiter notebook and _fluopi_ module**
 
