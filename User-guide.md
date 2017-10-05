@@ -1,15 +1,15 @@
 # Step-by-step user guide
-Built the **FluoPi** not requires any special abilities but access to a _3D printer_ and a _laser cutter_. Here we describe all the steps you should follow to get your own working FluoPi device, the image obtention process and how to perform some analysis of the obtained data.
+Building the **FluoPi** does not require any special abilities; just access to a _3D printer_ and a _laser cuting machine_. Here we describe all the steps in assembling your own FluoPi device, acquiring images and perform some analysis of the obtained data.
 
 ## General Pipeline
-The general view to built and set the device is as it:
+
 1. [Clone the github repository](#1.-cloning-the-repository) on your computer
 2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
 3. [Set the Raspberry Pi and the camera](#set-the-raspberry-pi-and-camera)
 4. Perform [equipment test](#fluopi-test)
-Until here the equipment ready to take images (e.g. to see electrophoresis gels). You can found an example of a typical session in [image acquisition](#image-acquisition)
+After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in [image acquisition](#image-acquisition)
 
-We also developed genetic biological resources to perform experimentation and a python code to manage the obtained data together analyze timelapse of growing colonies. If you are interested in one or both of them, you should follow the next steps:
+We also developed genetic resources to perform experiments and a python code to manage and analyze the data (e.g. timelapse of growing colonies):
 
 5. [Perform experimentation](#performing-experimentation-and-data-acquisition) with the described biological material or with your own resources.  
   * [Image acquisition](#image-acquisition)
