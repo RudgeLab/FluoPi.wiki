@@ -3,7 +3,7 @@ Built the **FluoPi** not requires any special abilities but access to a _3D prin
 
 ## General Pipeline
 The general view to built and set the device is as it:
-1. [Clone the github repository](#cloning-the-repository) on your computer
+1. [Clone the github repository](#1.-cloning-the-repository) on your computer
 2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
 3. [Set the Raspberry Pi and the camera](#set-the-raspberry-pi-and-camera)
 4. Perform [equipment test](#fluopi-test)
@@ -127,7 +127,10 @@ create a folder to store the images
 execute the script by writing in the command prompt `python timelapse.py arg1 arg2 arg3 arg4` where `arg1 = folder name`, `arg2 = images prefix name`, `arg3 = time step size`,`arg4 = number of time steps`
 check in the folder explorer if the images are being properly saved.
 
+### Move images
+You can get the images using a USB storage device, but it is not recommended to connect and disconnect stuff on the Raspberry Pi USB ports meanwhile you are running a timelapse (it can generate undesired movement on your experiment).
 
+To remote/inline data transfer it is possible to move the files through a wifi connection by establishing a _ssh_ connection or using softwares such as [team viewer](https://pages.teamviewer.com/published/raspberrypi/)
 
 ## **6. Set the Jupiter notebook and _fluopi_ module**
 
