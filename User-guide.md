@@ -1,5 +1,5 @@
 # Step-by-step user guide
-Building the **FluoPi** does not require any special abilities; just access to a _3D printer_ and a _laser cuting machine_. Here we describe all the steps in assembling your own FluoPi device, acquiring images and perform some analysis of the obtained data.
+Building the **FluoPi** does not require any special abilities; just access to a _3D printer_ and a _laser cutter_. Here we describe all the steps in assembling your own FluoPi device, acquiring images and performing some analysis of the resulting data.
 
 ## General Pipeline
 
