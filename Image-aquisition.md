@@ -1,14 +1,4 @@
-We also developed genetic resources to perform experiments and python code to manage and analyze the data (e.g. timelapse of growing colonies):
-
-1. [Perform experiment](#performing-experimentation) with the described biological material or with your own resources.  
-  * [Image acquisition](#image-acquisition)
-  * [Move images](#move-images) 
-2. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
-3. [Perform analysis](#analysing-the-data)
-
-
-### Image acquisition
-#### simple images
+## Single snapshot images
 To take images you should follow these steps:  
  * make sure you have all the parts connected (camera cable, led control cable, HDMI cable to a screen, and power supply inputs)
  * turn on the raspberry pi
@@ -19,8 +9,11 @@ To take images you should follow these steps:
  * Set the focus with the camera wheel
 ![setting_focus](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/setting_focus.jpg)
  * stop the preview with `ctrl+c`
- * try different camera settings until you agree (e.g. raspistill -t 0 -awbg 1,1 -ISO 200 -ss 50000). See [camera settings](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) for full documentation.
- * to capture images include the -o command (e.g.  raspistill -awbg 1,1 -ISO 200 -ss 50000 -o image_name.tif)
+
+To save images to file include the `-o` option (e.g.  raspistill -awbg 1,1 -ISO 200 -ss 50000 -o image_name.tif)
+
+In this way you can try different camera settings until you are happy (e.g. raspistill -t 0 -awbg 1,1 -ISO 200 -ss 50000). See [camera settings](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) for full documentation.
+
 
 #### timelapse
  * Make sure you have installed/up to date the [camera python library][python library]
