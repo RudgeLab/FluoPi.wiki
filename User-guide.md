@@ -1,7 +1,7 @@
 # Step-by-step user guide
 Building the **FluoPi** does not require any special abilities; just access to a _3D printer_ and a _laser cutter_. Here we describe all the steps in assembling your own FluoPi device, acquiring images and performing some analysis of the resulting data.
 
-## General Pipeline
+## Construction and set up of FluoPi
 
 1. [Clone the github repository](#cloning-the-repository) on your computer 
 2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
@@ -10,13 +10,15 @@ Building the **FluoPi** does not require any special abilities; just access to a
 
 After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in [image acquisition](#image-acquisition).
 
-We also developed genetic resources to perform experiments and a python code to manage and analyze the data (e.g. timelapse of growing colonies):
+## Performing a timelapse experiment
 
-5. [Perform experiment](#performing-experimentation) with the described biological material or with your own resources.  
+We also developed genetic resources to perform experiments and python code to manage and analyze the data (e.g. timelapse of growing colonies):
+
+1. [Perform experiment](#performing-experimentation) with the described biological material or with your own resources.  
   * [Image acquisition](#image-acquisition)
   * [Move images](#move-images) 
-6. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
-7. [Perform analysis](#analysing-the-data)
+2. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
+3. [Perform analysis](#analysing-the-data)
 
 ## <a name="cloning-the-repository"></a>1. Cloning the repository
 Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer (or the RaspberryPi) by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git).
@@ -61,7 +63,7 @@ Construct the device following assembly steps from [Assembly Instructions.pdf](h
    open a terminal and write `raspistill -t 0`. This will start a preview. To stop it you have to press `ctrl+c` in the keyboard.
 
 ### Using the camera
-There is a lot of options to control the camera:
+There are a lot of options to control the camera:
 
  * You can manage the camera directly in the command-line with  `raspistill`. [Here](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) is complete documentation of camera instructions and commands to set the image capture.
 
@@ -69,8 +71,8 @@ There is a lot of options to control the camera:
 
  * Also, there are special modules to control the camera. [Here](https://www.raspberrypi.org/magpi/issues/essentials_camera_v1/) is one of the most popular.
 
-### _Ready to use_ code
-We also developed some simple code for hardware control and image acquisition which are available on [github](https://github.com/SynBioUC/FluoPi/tree/master/Hardware_control).
+### FluoPi control scripts
+We also developed some simple code for hardware control and image acquisition which are in the repo [github](https://github.com/SynBioUC/FluoPi/tree/master/Hardware_control).
 `turnON.py`  → turn ON the LEDs  
 `turnOFF.py` → turn OFF the LEDs  
 `timelapse.py` → perform timelapses image capture
