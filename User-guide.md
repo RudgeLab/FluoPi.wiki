@@ -49,7 +49,7 @@ Construct the device following assembly steps from [Assembly Instructions.pdf](h
 ## 3. Set the Raspberry Pi and camera
 
  * Get a raspberry pi  
-   * If you didn't  buy a SD card with _noobs_ operating system pre-installed, download and install it following the instructions [here](https://www.raspberrypi.org/documentation/installation/noobs.md)
+   * If you didn't buy a SD card with _noobs_ operating system pre-installed, download and install it following the instructions [here](https://www.raspberrypi.org/documentation/installation/noobs.md)
  * Enable the camera  
    * turn on the raspberry pi by plugging it
    * go to init/interfaces/ and turn “Enable camera” ![Enable raspberry camera](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/cam_enable.tif)
@@ -85,16 +85,16 @@ We also developed some simple code for hardware control and image acquisition wh
 As you have the hardware and software ready you should be able to manage the LEDs manually (i.e. with the switch) and digitally (i.e. with the code):
 
 #### _Manual_
-It simply consists in to press the switch to turn on and off the LEDs. It is useful to perform camera tests or to take an isolated image. 
-Never left the LEDs on for long times because they heat the equipment, which apart of be non-eco-friendly, affects the biological samples and could be dangerous.
+It simply consists of pressing the switch to turn on and off the LEDs. It is useful to perform camera tests or to take an isolated image. 
+Never leave the LEDs on for long times because they heat the equipment, which apart of be non-eco-friendly, affects the biological samples and could be dangerous.
 #### _Digital_
 To use the code you have to turn the manual switch off. Then you have to proceed this way:
-open a terminal and use `cd` to go to the folder where you have the ‘hardware control’ codes execute them by writing in the terminal `python turnON.py` (LEDs should turn on) and `python turnOFF.py`
+open a terminal and use `cd` to go to the folder where you have the ‘hardware control’ codes and execute them by writing in the terminal `python turnON.py` (LEDs should turn on) and `python turnOFF.py`
 
 Note: Make sure you have the cables connected in the correct _pin_ (i.e. negative -black- cable on position 30  and positive -red- cable on position 29)
 ![GPIO RP3](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/GPIO.png)
 
-## 5. Performing experimentation and data acquisition
+## 5. Performing experiments and data acquisition
 
 ### Experimentation
 * #### Available biological resources  
@@ -104,15 +104,15 @@ Get plasmids from Addgene and prepare samples following any of our protocols fro
   * dx.doi.org/10.17504/protocols.io.jsucnew
 
 * #### Custom experimentation  
- Of course, you are able to use your own experimental resources and protocols.
+ Of course, you can use your own experimental resources and protocols.
 
 * #### Sample data  
-  Finally, you can use images examples which you can download as a zip from  [OSF](https://osf.io/dy6p2/). This is especially useful to perform tests, figure out what to expect from experimentation or to teach.
+  Finally, you can use image examples from  [OSF](https://osf.io/dy6p2/). This is especially useful to perform tests, figure out what to expect from experimentation and teach.
 
 ### image acquisition
 #### simple images
-To take images you should follow this steps:  
- * make sure you have all the stuff connected (camera cable, led control cable, HDMI cable to a screen, and power supply inputs)
+To take images you should follow these steps:  
+ * make sure you have all the parts connected (camera cable, led control cable, HDMI cable to a screen, and power supply inputs)
  * turn on the raspberry pi
  * put the sample over the transilluminator
  * turn the LEDs on (digitally)
@@ -126,14 +126,14 @@ To take images you should follow this steps:
 
 #### timelapse
  * Make sure you have installed/up to date the [camera python library][python library]
- * Find proper camera settings following the previous procedure. It’s recommended perform this task with a _sample of calibration_ (e.g. a previously grown plate with colonies of a strain expressing GFP if you want to run a timelapse of this bacterias). You should give a fixed values at least to the ISO, the white balance (-awbg) and the exposure time(-ss) to have consistency in the obtained data.
+ * Find proper camera settings following the previous procedure. It’s recommended perform this task with a _sample of calibration_ (e.g. a previously grown plate with colonies of a strain expressing GFP if you want to run a timelapse of this bacterias). You should provide a fixed values at least to the ISO, the white balance (-awbg) and the exposure time(-ss) to have consistency in the obtained data.
  * Open timelapse.py file and type the defined values in the proper spaces and save the changes.
 create a folder to store the images
  * Execute the script by writing in the command prompt `python timelapse.py arg1 arg2 arg3 arg4` where `arg1 = folder name`, `arg2 = images prefix name`, `arg3 = time step size`,`arg4 = number of time steps`
  * check in the folder explorer if the images are being properly saved.
 
 ### Move images
- * You can get the images using a USB storage device, but it is not recommended to connect and disconnect stuff on the Raspberry Pi USB ports meanwhile you are running a timelapse (it can generate undesired movement on your experiment).
+ * You can get the images using a USB storage device, but it is not recommended to connect and disconnect devices on the Raspberry Pi USB ports meanwhile you are running a timelapse (it can generate undesired movement on your experiment).
 
  * To remote/inline data transfer it is possible to move the files through a wifi connection by establishing a _ssh_ connection or using softwares such as [team viewer](https://pages.teamviewer.com/published/raspberrypi/)
 
@@ -159,7 +159,7 @@ _windows_
 * in the terminal go to the path where the notebooks were download, then execute the _jupyter_ by just typing in the terminal: `jupyter notebook`
 ![executing jupyter](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/'Execute jupyter.png')
 
-The _Jupyter_ should get opened in a new tab of your default explorer system, here you can go through the folders and open the notebooks by a simple click on them.
+The _Jupyter_ should be opened in a new tab of your default explorer system, here you can go through the folders and open the notebooks by a simple click on them.
 ![jupyter explorer](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/open_notebooks.png)
 
 ## **7. Analysing the data**
