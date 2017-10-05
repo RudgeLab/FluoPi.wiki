@@ -8,23 +8,6 @@ We also developed genetic resources to perform experiments and python code to ma
 2. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
 3. [Perform analysis](#analysing-the-data)
 
-
-
-### FluoPi control scripts
-We also developed some simple code for hardware control and image acquisition which are in the repo [github](https://github.com/SynBioUC/FluoPi/tree/master/Hardware_control).
-`turnON.py`  → turn ON the LEDs  
-`turnOFF.py` → turn OFF the LEDs  
-`timelapse.py` → perform timelapses image capture
-
-
-**_troubleshooting_**:
-
- * When the camera is connected the raspberry doesn’t init: probably the camera is broken you need a new one. Make sure you are using the proper cable.
- * The preview doesn’t work: make sure camera is “Enable” on _interfaces_
- * Timelapse.py doesn’t work: make sure you have installed or actualized the [camera python library][python library]
-
-## <a name="performing-experimentation"></a>5. Performing experiments and data acquisition
-
 ### Experimentation
 * #### Available biological resources  
 Get plasmids from Addgene and prepare samples following any of our protocols from: 
