@@ -58,14 +58,14 @@ Construct the device following assembly steps from [Assembly Instructions.pdf](h
  * Turn off the raspberry pi and connect the camera (always TURN OFF before you connect or disconnect the camera!) 
 ![proper camera connection](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/camera_connection.jpg)
  * Perform a camera test:  
-   open a terminal and write `raspistill -t 0`. This will start a preview. To stop it you have to press `_ctrl+c_`
+   open a terminal and write `raspistill -t 0`. This will start a preview. To stop it you have to press `ctrl+c` in the keyboard.
 
 ### Using the camera
 There is a lot of options to control the camera:
 
  * You can manage the camera directly in the command-line with  `_raspistill_`. [Here](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) is a complete documentation of camera instructions and commands to set the image capture.
 
- * To use the camera on python scripts (e.g. timelapse programming) there is a [python interface library to manage the camera](https://www.raspberrypi.org/documentation/usage/camera/python/README.md). We use that library to built our codes and you can develop your own codes based on the library too.
+ * To use the camera on python scripts (e.g. timelapse programming) there is a [python interface library to manage the camera][python library]. We use that library to built our codes and you can develop your own codes based on the library too.
 
  * Also, there are special modules to control the camera. [Here](https://www.raspberrypi.org/magpi/issues/essentials_camera_v1/) is one of the most popular.
 
@@ -80,7 +80,7 @@ We also developed some simple code for hardware control and image acquisition wh
 
  * When the camera is connected the raspberry doesn’t init: probably the camera is broken you need a new one. Make sure you are using the proper cable.
  * The preview doesn’t work: make sure camera is “Enable” on _interfaces_
- * Timelapse.py doesn’t work: make sure you have actualized the [camera python library](https://www.raspberrypi.org/documentation/usage/camera/python/README.md)
+ * Timelapse.py doesn’t work: make sure you have installed or actualized the [camera python library][python library]
 
 ## 4. FluoPi test
 As you have the hardware and software ready you should be able to manage the LEDs manually (i.e. with the switch) and digitally (i.e. with the code):
@@ -120,11 +120,13 @@ To take images you should follow this steps:
  * start a preview (type on the command-prompt: raspistill -t 0)
  * set the desired height of the camera with the knob (loose a bit the knob -> move the camera  → tighten the knob) 
  * Set the focus with the camera wheel
- * stop the preview with ctrl+c
- * try different camera settings until you agree (e.g. raspistill -t 0 -awbg 1,1 -ISO 200 -ss 50000).
+![setting_focus](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/setting_focus.jpg)
+ * stop the preview with `ctrl+c`
+ * try different camera settings until you agree (e.g. raspistill -t 0 -awbg 1,1 -ISO 200 -ss 50000). See [camera settings](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) documentation.
  * to capture images include the -o command (e.g.  raspistill -awbg 1,1 -ISO 200 -ss 50000 -o image_name.tif)
 
 #### timelapse
+ * Make sure you have installed/up to date the [camera python library][python library]
  * Find proper camera settings following the previous procedure. It’s recommended perform this task with a _sample of calibration_ (e.g. a previously grown plate with colonies of a strain expressing GFP if you want to run a timelapse of this bacterias). You should give a fixed values at least to the ISO, the white balance (-awbg) and the exposure time(-ss) to have consistency in the obtained data.
  * Open timelapse.py file and type the defined values in the proper spaces and save the changes.
 create a folder to store the images
@@ -170,3 +172,4 @@ Also, there are proper _docstring_ documentation**[put link]** of the _fluopi_ m
 ### Make analysis scripts
 Once you have defined some desired analysis it is recommended to write specific scripts to perform them at once. This approach consumes fewer computer resources and could let you analyze different sets of data in a faster way. There is a lot of python text editors such as [spyder](https://pythonhosted.org/spyder/). 
 
+[python library]: https://www.raspberrypi.org/documentation/usage/camera/python/README.md
