@@ -109,7 +109,7 @@ Get plasmids from Addgene and prepare samples following any of our protocols fro
 * #### Sample data  
   Finally, you can use image examples from  [OSF](https://osf.io/dy6p2/). This is especially useful to perform tests, figure out what to expect from experimentation and teach.
 
-### image acquisition
+### Image acquisition
 #### simple images
 To take images you should follow these steps:  
  * make sure you have all the parts connected (camera cable, led control cable, HDMI cable to a screen, and power supply inputs)
