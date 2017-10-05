@@ -23,19 +23,6 @@ We also developed some simple code for hardware control and image acquisition wh
  * The preview doesn’t work: make sure camera is “Enable” on _interfaces_
  * Timelapse.py doesn’t work: make sure you have installed or actualized the [camera python library][python library]
 
-## <a name="fluopi-test"></a>4. Test the illumination system
-As you have the hardware and software ready you should be able to manage the LEDs manually (i.e. with the switch) and digitally (i.e. with the code):
-
-#### _Manual_
-It simply consists of pressing the switch to turn on and off the LEDs. It is useful to perform camera tests or to take an isolated image. 
-Never leave the LEDs on for long times because they heat the equipment, which apart of be non-eco-friendly, affects the biological samples and could be dangerous.
-#### _Digital_
-To use the code you have to turn the manual switch off. Then you have to proceed this way:
-open a terminal and use `cd` to go to the folder where you have the ‘hardware control’ codes and execute them by writing in the terminal `python turnON.py` (LEDs should turn on) and `python turnOFF.py`
-
-Note: Make sure you have the cables connected in the correct _pin_ (i.e. negative -black- cable on position 30  and positive -red- cable on position 29)
-![GPIO RP3](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/GPIO.png)
-
 ## <a name="performing-experimentation"></a>5. Performing experiments and data acquisition
 
 ### Experimentation
