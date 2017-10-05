@@ -149,7 +149,7 @@ but if you have pip installation available, you should be capable to do it by si
 windows
 open a terminal (init/execute/cmd)
 in the terminal go to the path where the notebooks were download, then execute the _jupyter_ by just typing in the terminal: `jupyter notebook`
-![executing jupyter](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/Execute jupyter.png)
+![executing jupyter](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/'Execute jupyter.png')
 
 The _Jupyter_ should get opened in a new tab of your default explorer system, here you can go through the folders and open the notebooks by a simple click on them.
 ![jupyter explorer](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/open_notebooks.png)
