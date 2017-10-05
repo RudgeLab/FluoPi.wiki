@@ -59,3 +59,16 @@ There are a lot of options to control the camera:
  * To use the camera on python scripts (e.g. timelapse programming) there is a [python interface library to manage the camera][python library]. We use that library to built our codes and you can develop your own codes based on the library too.
 
  * Also, there are special modules to control the camera. [Here](https://www.raspberrypi.org/magpi/issues/essentials_camera_v1/) is one of the most popular.
+
+## <a name="fluopi-test"></a>4. Test the illumination system
+As you have the hardware and software ready you should be able to manage the LEDs manually (i.e. with the switch) and digitally (i.e. with the code):
+
+#### _Manual_
+It simply consists of pressing the switch to turn on and off the LEDs. It is useful to perform camera tests or to take an isolated image. 
+Never leave the LEDs on for long times because they heat the equipment, which apart of be non-eco-friendly, affects the biological samples and could be dangerous.
+#### _Digital_
+To use the code you have to turn the manual switch off. Then you have to proceed this way:
+open a terminal and use `cd` to go to the folder where you have the ‘hardware control’ codes and execute them by writing in the terminal `python turnON.py` (LEDs should turn on) and `python turnOFF.py`
+
+Note: Make sure you have the cables connected in the correct _pin_ (i.e. negative -black- cable on position 30  and positive -red- cable on position 29)
+![GPIO RP3](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/GPIO.png)
