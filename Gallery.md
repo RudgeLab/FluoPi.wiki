@@ -1,1 +1,1 @@
-# Example and strinking images
+# Example and striking images
