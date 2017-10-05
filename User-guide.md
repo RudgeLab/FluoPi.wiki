@@ -3,7 +3,7 @@ Built the **FluoPi** not requires any special abilities but access to a _3D prin
 
 ## General Pipeline
 The general view to built and set the device is as it:
-1. [Clone the github repository](#1.-cloning-the-repository) on your computer
+1. [Clone the github repository](#-cloning-the-repository) on your computer
 2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
 3. [Set the Raspberry Pi and the camera](#set-the-raspberry-pi-and-camera)
 4. Perform [equipment test](#fluopi-test)
