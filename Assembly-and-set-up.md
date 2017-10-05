@@ -72,3 +72,17 @@ open a terminal and use `cd` to go to the folder where you have the ‘hardware 
 
 Note: Make sure you have the cables connected in the correct _pin_ (i.e. negative -black- cable on position 30  and positive -red- cable on position 29)
 ![GPIO RP3](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/GPIO.png)
+
+#### FluoPi control scripts
+We also developed some simple code for hardware control and image acquisition which are in the repo [github](https://github.com/SynBioUC/FluoPi/tree/master/Hardware_control).
+`turnON.py`  → turn ON the LEDs  
+`turnOFF.py` → turn OFF the LEDs  
+`timelapse.py` → perform timelapses image capture
+
+
+**_troubleshooting_**:
+
+ * When the camera is connected the raspberry doesn’t init: probably the camera is broken you need a new one. Make sure you are using the proper cable.
+ * The preview doesn’t work: make sure camera is “Enable” on _interfaces_
+ * Timelapse.py doesn’t work: make sure you have installed or actualized the [camera python library][python library]
+
