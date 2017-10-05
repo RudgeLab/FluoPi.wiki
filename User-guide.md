@@ -8,6 +8,8 @@ We also developed genetic resources to perform experiments and python code to ma
 2. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
 3. [Perform analysis](#analysing-the-data)
 
+
+## <a name="performing-experimentation"></a>5. Performing experiments and data acquisition
 ### Experimentation
 * #### Available biological resources  
 Get plasmids from Addgene and prepare samples following any of our protocols from: 
