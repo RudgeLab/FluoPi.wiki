@@ -6,6 +6,8 @@
 
 ### [[Typical experiments]]
 
+### [[Analyzing image data]]
+
 ## [[Example notebooks]]
 
 ## [[Gallery]]
