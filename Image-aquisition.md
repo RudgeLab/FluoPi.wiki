@@ -1,71 +1,30 @@
 ## Single snapshot images
 To take images you should follow these steps:  
- * make sure you have all the parts connected (camera cable, led control cable, HDMI cable to a screen, and power supply inputs)
- * turn on the raspberry pi
- * put the sample over the transilluminator
- * turn the LEDs on (digitally)
- * start a preview (type on the command-prompt: raspistill -t 0)
- * set the desired height of the camera with the knob (loose a bit the knob -> move the camera  → tighten the knob) 
+ * Make sure you have all the parts connected (camera cable, led control cable, HDMI cable to a screen, and power supply inputs)
+ * Turn on the raspberry pi
+ * Put the sample over the transilluminator
+ * Turn the LEDs on (digitally with `python turnOn.py`)
+ * Start the camera preview (type on the command-prompt: raspistill -t 0)
+ * Set the desired height of the camera with the knob (loosen a bit the knob -> move the camera  → tighten the knob) 
  * Set the focus with the camera wheel
 ![setting_focus](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/setting_focus.jpg)
- * stop the preview with `ctrl+c`
-
-To save images to file include the `-o` option (e.g.  raspistill -awbg 1,1 -ISO 200 -ss 50000 -o image_name.tif)
+ * Stop the preview with `ctrl+c`
 
 In this way you can try different camera settings until you are happy (e.g. raspistill -t 0 -awbg 1,1 -ISO 200 -ss 50000). See [camera settings](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md) for full documentation.
 
+To save images to file include the `-o` option (e.g.  raspistill -o image_name.tif)
 
-#### timelapse
- * Make sure you have installed/up to date the [camera python library][python library]
- * Find proper camera settings following the previous procedure. It’s recommended perform this task with a _sample of calibration_ (e.g. a previously grown plate with colonies of a strain expressing GFP if you want to run a timelapse of this bacterias). You should provide a fixed values at least to the ISO, the white balance (-awbg) and the exposure time(-ss) to have consistency in the obtained data.
- * Open timelapse.py file and type the defined values in the proper spaces and save the changes.
-create a folder to store the images
- * Execute the script by writing in the command prompt `python timelapse.py arg1 arg2 arg3 arg4` where `arg1 = folder name`, `arg2 = images prefix name`, `arg3 = time step size`,`arg4 = number of time steps`
- * check in the folder explorer if the images are being properly saved.
+
+
+## Timelapse
+ * Make sure you have installed/updated the [camera python library][python library]
+ * Find proper camera settings following the previous procedure. It’s recommended to perform this task with a _calibration sample_ (e.g. a previously grown plate with colonies of the strain of interest). You should provide fixed values for the ISO, the white balance (-awbg) and the exposure time (-ss) to have consistency in the data.
+ * Open `timelapse.py` and type the defined parameter values in the proper spaces and save the changes.
+ * Create a folder to store the images
+ * Execute the timelapse script `python timelapse.py <folder name> <img filename prefix> <time step> <number of steps>` 
 
 ### Move images
  * You can get the images using a USB storage device, but it is not recommended to connect and disconnect devices on the Raspberry Pi USB ports meanwhile you are running a timelapse (it can generate undesired movement on your experiment).
 
- * To remote/inline data transfer it is possible to move the files through a wifi connection by establishing a _ssh_ connection or using softwares such as [team viewer](https://pages.teamviewer.com/published/raspberrypi/)
+ * To remote/inline data transfer it is possible to move the files through a wifi connection by establishing a _ssh_ connection or using software such as [team viewer](https://pages.teamviewer.com/published/raspberrypi/)
 
-## <a name="set-the-jupiter-notebook-and-fluopi-module"></a>6. Set the Jupiter notebook and _fluopi_ module
-
-### Tutorial and examples: 
-There is a lot of material on how to use the jupyter notebook, here is a [github guide](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#programming-and-computer-science)
-
-####  1- Installing _Jupyter_
-Option 1: Direct _Jupyter_ installation  
- Install jupyter from <http://jupyter.org/install.html>
-
-Option 2: install anaconda (or miniconda)  
- Install Anaconda from <https://docs.anaconda.com/anaconda/install/>
-
-#### 2-  Install the _fluopi_ package
-You can see a complete guide about [package installation](https://packaging.python.org/tutorials/installing-packages/)
-but if you have _pip_ installation available, you should be capable to do it by simple open a terminal and type: `pip install ‘fluopi’`
-
-### 3- Execute Jupyter Notebook
-_windows_  
-* open a terminal (init/execute/cmd)
-* in the terminal go to the path where the notebooks were downloaded, then execute the _jupyter_ by just typing in the terminal: `jupyter notebook`
-![executing jupyter](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/execute_jupyter.png)
-
-The _Jupyter_ should be open in a new tab of your default explorer system, here you can go through the folders and open the notebooks by a simple click on them.
-![jupyter explorer](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/open_notebooks.png)
-
-## <a name="analysing-the-data"></a>7. Analysing the data
-
-### Explore the data and the fluopi module
-We encourage you to use the jupyter notebooks to explore the _fluopi_ module functions and to figure out how to analyze the data. Jupyter notebooks are especially useful to explore parameters values required by the functions or the data to be used.
-
-There are proper _docstring_ documentation **put link** of the _fluopi_ module, where you can see the whole list of functions and read about them. Also, you can see specific function documentation directly with the _help_ in a python terminal or jupyter notebook.
-
- **e.g.**
-```python
-from fluopi import analysis as flua
-?flua.get_im_data
-```
-### Make analysis scripts
-Once you have defined some desired analysis it is recommended to write specific scripts to perform them at once. This approach consumes fewer computer resources and could let you analyze different sets of data in a faster way. There is a lot of python text editors - such as [spyder](https://pythonhosted.org/spyder/) - which can be useful to write scripts.
-
-[python library]: https://www.raspberrypi.org/documentation/usage/camera/python/README.md
