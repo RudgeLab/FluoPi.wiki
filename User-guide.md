@@ -1,21 +1,21 @@
 # Step-by-step user guide
-Built the FluoPi not requires any special abilities but access to a 3D printer and a laser cutter. Here we describe all the steps you should follow to get your own working FluoPi device, the image obtention process and how to perform some analysis of the obtained data.
+Built the **FluoPi** not requires any special abilities but access to a _3D printer_ and a _laser cutter_. Here we describe all the steps you should follow to get your own working FluoPi device, the image obtention process and how to perform some analysis of the obtained data.
 
 ## General Pipeline
 The general view to built and set the device is as it:
-1. Clone the github repository on your computer
-2. Buy all the materials and follow the instructions to assemble the hardware
-3. Set the Raspberry Pi and the camera
-4. Perform equipment test
+1. [Clone the github repository](#cloning-the-repository) on your computer
+2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
+3. [Set the Raspberry Pi and the camera](#set-the-raspberry-pi-and-camera)
+4. Perform [equipment test](#fluopi-test)
 Until here the equipment ready to take images (e.g. to see electrophoresis gels). You can found an example of a typical session in [image acquisition](#image-acquisition)
 
-We also developed genetic biological resources and a python code to analyze timelapse of growing colonies. If you are interested in one or both of them, you should follow the next steps:
+We also developed genetic biological resources to perform experimentation and a python code to manage the obtained data together analyze timelapse of growing colonies. If you are interested in one or both of them, you should follow the next steps:
 
-5. Perform experimentation with the described biological material or with your own resources.
-  * Image acquisition
-  * Move images 
-6. Set the Jupiter notebook and fluopi module.
-7. Perform analysis
+5. [Perform experimentation](#performing-experimentation-and-data-acquisition) with the described biological material or with your own resources.  
+  * [Image acquisition](#image-acquisition)
+  * [Move images](#move-images) 
+6. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
+7. [Perform analysis](#analysing-the-data)
 
 ## 1. Cloning the repository
 Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer (or the RaspberryPi) by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git).
@@ -25,36 +25,36 @@ Hardware_control contain all the files to control the equipment (e.g. to run tim
 All the other files (_fluopi_ module, jupyter notebooks, etc)  are not necessary to be on the Pi because the typical way of work is to take the images with the FluoPi, transfer the images to your computer or laptop and perform the analysis on it.
 
 
-## 2. Hardware
-## Getting the materials and pieces
-Get all the materials necessary to assemble the equipment, which are listed in the file [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf) (last page, “Bill of materials” table)
+## 2. Assemble the hardware
+### Getting the materials and pieces
+ * Get all the materials necessary to assemble the equipment, which are listed in the file [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf) (last page - “Bill of materials” table)
 
-Cut black, transparent, amber and blue acrylics using these files:
-	Black Ac - 2 - 3mm - 800x500 mm.dxf 
-	Black Ac - 3mm - 800x500 mm.dxf 	
-Transp Ac - 3mm - 300x300 mm.dxf
- 	Amber Ac - 3mm - 300x300 mm.dxf 	
-	Blue Ac - 3mm - 300x300 mm.dxf 	
+ * Cut black, transparent, amber and blue acrylics using these files:  
+   * Black Ac - 2 - 3mm - 800x500 mm.dxf 
+   * Black Ac - 3mm - 800x500 mm.dxf 	
+   * Transp Ac - 3mm - 300x300 mm.dxf
+   * Amber Ac - 3mm - 300x300 mm.dxf 	
+   * Blue Ac - 3mm - 300x300 mm.dxf 	
 
-	Cut diffusing paper (tracing paper)  using the file:
-paper Diffusor - 300x300 mm.dxf
+ * Cut diffusing paper (tracing paper)  using the file:  
+   *paper Diffusor - 300x300 mm.dxf
  	
-Print the 3D pieces from the file Fluopi - All 3D print parts.stl. This is ready to print file, then you only need to open it on your 3D printer software and sent to print.
+ * Print the 3D pieces from the file _"Hardware_design_files\3D\Readytoprint\Fluopi - All 3D print parts.stl"_. This is ready to print file, then you only need to open it on your 3D printer software and sent it to print.
 
-Fabricate PCB from files located at PCB folder and assemble/solder electronic components following steps from [docubricks](http://docubricks.com/viewer.jsp?id=701517893260717056)
+ * Fabricate PCB from files located at PCB folder and assemble/solder electronic components following steps from [docubricks](http://docubricks.com/viewer.jsp?id=701517893260717056)
 
-## Assembly the device
+### Assembly the device
 Construct the device following assembly steps from [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf)  or follow step-by-step guidelines at [docubricks](http://docubricks.com/viewer.jsp?id=701517893260717056)
 
 
 ## 3. Set the Raspberry Pi and camera
 
-get a raspberry pi
-if you didn't  buy a SD card with _noobs_ pre-installed, download and install it following the instructions [here](https://www.raspberrypi.org/documentation/installation/noobs.md)
-
-Enable the camera
-Turn on the raspberry pi by plugging it
-Go to init/interfaces/ and turn “Enable camera” ![Enable raspberry camera](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/cam_enable.tif)
+ * Get a raspberry pi  
+   * If you didn't  buy a SD card with _noobs_ operating system pre-installed, download and install it following the instructions [here](https://www.raspberrypi.org/documentation/installation/noobs.md)
+ * Connect the camera with the **raspberry pi off**
+ * Enable the camera  
+   * turn on the raspberry pi by plugging it
+   * go to init/interfaces/ and turn “Enable camera” ![Enable raspberry camera](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/cam_enable.tif)
 
 Turn off the raspberry pi and connect the camera (always TURN OFF before you connect or disconnect the camera!) 
 ![proper camera connection](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/camera_connection.jpg)
