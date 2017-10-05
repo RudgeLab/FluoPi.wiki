@@ -27,7 +27,7 @@ All the other files (_fluopi_ module, jupyter notebooks, etc) are not necessary 
 
 ## <a name="assemble-the-hardware"></a>2. Hardware assembly
 ### Getting the materials and pieces
- * Get all the materials necessary to assemble the equipment, which are listed in the file [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf) (last page - “Bill of materials” table)
+ * Get all the materials necessary to assemble the equipment, which are listed in the file [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf) (last page - “Bill of materials” table). As a reference, you can see the [cost breakdown for Chile](https://github.com/SynBioUC/FluoPi/blob/master/Cost_Breakdowm_Chile_Ref.xlsx)
 
  * Cut black, transparent, amber and blue acrylics using these files:  
    * Black Ac - 2 - 3mm - 800x500 mm.dxf 
