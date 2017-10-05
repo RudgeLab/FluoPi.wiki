@@ -1,5 +1,3 @@
-## Performing a timelapse experiment
-
 We also developed genetic resources to perform experiments and python code to manage and analyze the data (e.g. timelapse of growing colonies):
 
 1. [Perform experiment](#performing-experimentation) with the described biological material or with your own resources.  
