@@ -4,7 +4,7 @@
 
 ### [[Assembly and set-up]]
 
-### [[Performing experiment]]
+### [[Typical experiments]]
 
 ## [[Example notebooks]]
 
