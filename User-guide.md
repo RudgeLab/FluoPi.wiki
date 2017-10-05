@@ -3,7 +3,7 @@ Built the **FluoPi** not requires any special abilities but access to a _3D prin
 
 ## General Pipeline
 The general view to built and set the device is as it:
-1. [Clone the github repository](#1-cloning-the-repository) on your computer
+1. [Clone the github repository](#1.cloning-the-repository) on your computer
 2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
 3. [Set the Raspberry Pi and the camera](#set-the-raspberry-pi-and-camera)
 4. Perform [equipment test](#fluopi-test)
@@ -17,7 +17,7 @@ We also developed genetic biological resources to perform experimentation and a 
 6. [Set the Jupiter notebook and fluopi module](#set-the-jupiter-notebook-and-fluopi-module)
 7. [Perform analysis](#analysing-the-data)
 
-## 1-Cloning the repository
+## 1.Cloning the repository
 Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer (or the RaspberryPi) by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git).
 
 Hardware_control contain all the files to control the equipment (e.g. to run timelapses) and have to be on your Raspberry Pi.
