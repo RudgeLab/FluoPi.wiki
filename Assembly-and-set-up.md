@@ -1,4 +1,3 @@
-# Assembling and setting up FluoPi
 Building the **FluoPi** does not require any special abilities; just access to a _3D printer_ and a _laser cutter_. Here we describe all the steps in assembling your own FluoPi device, acquiring images and performing some analysis of the resulting data.
 
 ## Construction and set up of FluoPi
