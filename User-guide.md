@@ -167,12 +167,12 @@ The _Jupyter_ should get opened in a new tab of your default explorer system, he
 
 ### Explore the data and the fluopi module
 We encourage you to use the jupyter notebooks to explore the _fluopi_ module functions and to figure out how to analyze the data. Jupyter notebooks are especially useful to explore parameters values required by the functions or the data to be used.
-Also, there are proper _docstring_ documentation **put link** of the _fluopi_ module, where you can see the whole list of functions and read about them, or you can see specific function documentation with the _help_ in a python terminal or jupyter notebook.
+
+There are proper _docstring_ documentation **put link** of the _fluopi_ module, where you can see the whole list of functions and read about them. Also, you can see specific function documentation directly with the _help_ in a python terminal or jupyter notebook.
 
  e.g.
-<pre><code>
-$ from fluopi import analysis as flua
-$ ?flua.get_im_data
+<pre><code> from fluopi import analysis as flua
+ ?flua.get_im_data
 </code></pre>
 
 ### Make analysis scripts
