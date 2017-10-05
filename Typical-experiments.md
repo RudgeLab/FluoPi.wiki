@@ -1,6 +1,6 @@
 ## Available protocols and biological resources  
 Get plasmids from Addgene and prepare samples following any of our protocols from: 
-  * [[dx.doi.org/10.17504/protocols.io.jsfcnbn]]
+  * [](dx.doi.org/10.17504/protocols.io.jsfcnbn)
   * dx.doi.org/10.17504/protocols.io.jsecnbe
   * dx.doi.org/10.17504/protocols.io.jsucnew
 
