@@ -2,8 +2,6 @@
 
 ## [[User guide]]
 
-## [[Examples]]
-
-## [[Technical documentation]]
+## [[Example notebooks]]
 
 ## [[Gallery]]
