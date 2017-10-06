@@ -1,4 +1,4 @@
-![GitHub Logo](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/press%20release%204.jpg)
+![GitHub Header](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/press%20release%204.jpg)
 
 ## **Introduction**
 
@@ -6,3 +6,4 @@ FluoPi is a project funded by the OpenPlant synthetic biology center (Cambridge)
 Also is possible use it as a blue light transilluminator (e.g. to see electrophoresis gel), recording images with raspicam or a cellphone camera.
 
 [[Images/scope_photo.jpg]]
+<img src="https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/fluopi23_logo.jpg" width="48">
