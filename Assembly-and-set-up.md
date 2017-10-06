@@ -82,7 +82,7 @@ We also developed some simple code for hardware control and image acquisition wh
 `turnOFF.py` → turn OFF the LEDs  
 `timelapse.py` → perform timelapses image capture
 
-Here is an image of a typical taking image session in the FluoPi :
+Here is an screenshot of a typical taking image session in the FluoPi :
 
 ![typical fluopi session](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/session.jpg)
 
