@@ -82,7 +82,7 @@ We also developed some simple code for hardware control and image acquisition wh
 `turnOFF.py` → turn OFF the LEDs  
 `timelapse.py` → perform timelapses image capture
 
-To use them you have to copy the _Hardware_control_ files in your raspberry pi, here is and example screenshot of how it should looks:
+To use them you have to copy the _Hardware_control_ files in your raspberry pi, here is and example screenshot of how it should look:
 
 ![fluopi raspberry folder](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/folder.jpg) 
 
