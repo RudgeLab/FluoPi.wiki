@@ -44,8 +44,8 @@ Construct the device following assembly steps from [Assembly Instructions.pdf](h
    * If you didn't buy a SD card with _noobs_ operating system pre-installed, download and install it following the instructions [here](https://www.raspberrypi.org/documentation/installation/noobs.md)
  * Enable the camera  
    * turn on the raspberry pi by plugging it
-   * go to init/interfaces/ and turn “Enable camera” 
-<img src="https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/cam_enable.tif" width="500">
+   * go to init/interfaces/ and turn “Enable camera”
+![Enable Rapberry camera](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/cam_enable.jpg) 
 
  * Turn off the raspberry pi and connect the camera (always TURN OFF before you connect or disconnect the camera!) 
 ![proper camera connection](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/camera_connection.jpg)
