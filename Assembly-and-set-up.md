@@ -29,7 +29,7 @@ All the other files (_fluopi_ module, jupyter notebooks, etc) are not necessary 
    * Blue Ac - 3mm - 300x300 mm.dxf 	
 
  * Cut diffuser paper (tracing paper) using the file:  
-   *paper Diffuser - 300x300 mm.dxf
+   * paper Diffuser - 300x300 mm.dxf
  	
  * Print the 3D pieces from the file _"Hardware_design_files\3D\Readytoprint\Fluopi - All 3D print parts.stl"_. This is a ready to print file.
 
@@ -44,12 +44,13 @@ Construct the device following assembly steps from [Assembly Instructions.pdf](h
    * If you didn't buy a SD card with _noobs_ operating system pre-installed, download and install it following the instructions [here](https://www.raspberrypi.org/documentation/installation/noobs.md)
  * Enable the camera  
    * turn on the raspberry pi by plugging it
-   * go to init/interfaces/ and turn “Enable camera” ![Enable raspberry camera](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/cam_enable.tif)
+   * go to init/interfaces/ and turn “Enable camera” ![Enable raspberry camera]https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/cam_enable.tif)
 
  * Turn off the raspberry pi and connect the camera (always TURN OFF before you connect or disconnect the camera!) 
 ![proper camera connection](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/camera_connection.jpg)
  * Perform a camera test:  
-   open a terminal and write `raspistill -t 0`. This will start a preview. To stop it you have to press `ctrl+c` in the keyboard.
+   open a terminal and write `raspistill -t 0`. This will start a preview. 
+   To stop it you have to press `ctrl+c` in the keyboard.
 
 ### Using the camera
 There are a lot of options to control the camera:
@@ -75,6 +76,7 @@ Note: Make sure you have the cables connected in the correct _pin_ (i.e. negativ
 
 #### FluoPi control scripts
 We also developed some simple code for hardware control and image acquisition which are in the repo [github](https://github.com/SynBioUC/FluoPi/tree/master/Hardware_control).
+
 `turnON.py`  → turn ON the LEDs  
 `turnOFF.py` → turn OFF the LEDs  
 `timelapse.py` → perform timelapses image capture
