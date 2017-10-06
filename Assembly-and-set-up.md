@@ -38,7 +38,7 @@ All the other files (e.g. _fluopi_ module, jupyter notebooks, etc) are not neede
 ### Assemble the device
 Construct the device following assembly steps from [Assembly Instructions.pdf](https://github.com/SynBioUC/FluoPi/blob/master/Hardware_design_files/Assembly%20Instructions.pdf)  or follow step-by-step guidelines at [docubricks](http://docubricks.com/viewer.jsp?id=701517893260717056)
 
-## <a name="set-up-raspberry-pi-and-camera"></a>3. Set the Raspberry Pi and camera
+## <a name="set-up-raspberry-pi-and-camera"></a>3. Set up the Raspberry Pi and camera
 
  * Get a raspberry pi  
    * If you didn't buy a SD card with _noobs_ operating system pre-installed, download and install it following the instructions [here](https://www.raspberrypi.org/documentation/installation/noobs.md)
