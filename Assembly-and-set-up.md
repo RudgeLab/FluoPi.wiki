@@ -86,7 +86,7 @@ To use them you have to copy the _Hardware_control_ files in your raspberry pi, 
 
 ![fluopi raspberry folder](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/folder.jpg) 
 
-Here is an screenshot of a typical taking image session in the FluoPi :
+Here is an screenshot of a typical imaging step with FluoPi :
 
 ![typical fluopi session](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/session.jpg)
 
