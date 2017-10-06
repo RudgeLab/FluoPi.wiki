@@ -10,7 +10,7 @@ Building the **FluoPi** does not require any special abilities; just access to a
 After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in the [[User guide]].
 
 ## <a name="getting-the-code"></a>1. Getting the code
-Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git).
+Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git). The repo contains the design files and specifications, as well as the Python analysis module `fluopi`, and the hardware control code.
 
 The folder _Hardware_control_ contain all the files to control the equipment (e.g. to run timelapses). You should copy this folder (via USB stick or network) to the Raspberry Pi.
 
