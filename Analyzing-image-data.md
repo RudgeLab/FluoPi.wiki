@@ -7,4 +7,3 @@ The examples of using `fluopi` are Jupyter notebooks. You can install Jupyter di
 We encourage you to use the jupyter notebooks to explore the `fluopi` module functions and to figure out how to analyze the data. Jupyter notebooks are especially useful to explore parameters values required by the functions or the data to be used.
 Once you have defined some desired analysis it is recommended to write specific scripts to perform them at once. This approach consumes fewer computer resources and could let you analyze different sets of data in a faster way. 
 
-[python library]: https://www.raspberrypi.org/documentation/usage/camera/python/README.md
