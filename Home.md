@@ -1,4 +1,4 @@
-![GitHub Logo](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/fluopi23_logo.jpg)
+![GitHub Logo](https://github.com/SynBioUC/FluoPi/blob/master/Images_wiki/press%20release%204.jpg)
 
 ## **Introduction**
 
