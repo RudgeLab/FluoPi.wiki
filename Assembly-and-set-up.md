@@ -14,7 +14,7 @@ Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your
 
 Hardware_control contain all the files to control the equipment (e.g. to run timelapses).
 
-All the other files (_fluopi_ module, jupyter notebooks, etc) are not necessary to be on the Pi because the images are taken with the FluoPi. You can transfer the images to your computer or laptop to perform the analysis on it.
+All the other files (e.g. _fluopi_ module, jupyter notebooks, etc) are not needed in the RPi because the images are taken with the FluoPi. You can transfer the images to your computer or laptop to perform the analysis.
 
 
 ## <a name="assemble-the-hardware"></a>2. Hardware assembly
