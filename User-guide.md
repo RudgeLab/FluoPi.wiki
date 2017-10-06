@@ -2,4 +2,4 @@
 
 ## [[Typical experiments]]
 
-## [[Performing experiment]]
+## [[Analyzing image data]]
