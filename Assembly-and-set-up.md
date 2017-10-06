@@ -2,19 +2,19 @@ Building the **FluoPi** does not require any special abilities; just access to a
 
 ## Construction and set up of FluoPi
 
-1. [Clone the github repository](#cloning-the-repository) on your computer 
+1. [Getting the code](#getting-the-code) on your computer and Raspberry Pi
 2. Buy all the materials and follow [assembly instructions](#assemble-the-hardware)
 3. [Set up the Raspberry Pi and RPI camera](#set-up-raspberry-pi-and-camera)
 4. [Test LEDs](#fluopi-test)
 
 After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in the [[User guide]].
 
-## <a name="cloning-the-repository"></a>1. Cloning the repository
-Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer (or the RaspberryPi) by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git).
+## <a name="getting-the-code"></a>1. Getting the code
+Clone the repository from [github](https://github.com/SynBioUC/FluoPi) into your computer by pressing the green button in the upper-right corner or using [git](https://git-scm.com/book/id/v2/Getting-Started-Installing-Git).
 
-Hardware_control contain all the files to control the equipment (e.g. to run timelapses).
+The folder _Hardware_control_ contain all the files to control the equipment (e.g. to run timelapses). You should copy this folder (via USB stick or network) to the Raspberry Pi.
 
-All the other files (e.g. _fluopi_ module, jupyter notebooks, etc) are not needed in the RPi. You can transfer the images to a personal computer to perform the analysis.
+All the other code (e.g. _fluopi_ module, jupyter notebooks, etc) is not needed on the RPi. You will transfer the images to a personal computer to perform the analysis using the `fluopi` module.
 
 
 ## <a name="assemble-the-hardware"></a>2. Hardware assembly
