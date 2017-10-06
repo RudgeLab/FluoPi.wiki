@@ -3,9 +3,9 @@ Building the **FluoPi** does not require any special abilities; just access to a
 ## Construction and set up of FluoPi
 
 1. [Clone the github repository](#cloning-the-repository) on your computer 
-2. Buy all the materials and follow the instructions to [assemble the hardware](#assemble-the-hardware)
-3. [Set up the Raspberry Pi and the camera](#set-up-raspberry-pi-and-camera)
-4. [Test the LEDs](#fluopi-test)
+2. Buy all the materials and follow [Assembly instructions](#assemble-the-hardware)
+3. [Set up the Raspberry Pi and RPI camera](#set-up-raspberry-pi-and-camera)
+4. [Test LEDs](#fluopi-test)
 
 After this, the equipment should be ready to take images (e.g. to see electrophoresis gels). You can find an example in the [[User guide]].
 
