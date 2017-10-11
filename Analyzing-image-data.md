@@ -1,4 +1,4 @@
-We provide a python package for analysis called `fluopi`. You can install from the source code in the repo or via `pip install fluopi`. The module has documentation **put link**, where you can see the whole list of functions and read about them. Also, you can see specific function documentation directly with _help_ in a python terminal or Jupyter notebook, e.g. 
+We provide a python package for analysis called `fluopi`. You can install from the source code in the repo or via `pip install fluopi`. The module has a [documentation page](<https://synbiouc.github.io/FluoPi/>), where you can see the whole list of functions and read about them. Also, you can see specific function documentation directly with _help_ in a python terminal or Jupyter notebook, e.g. 
 `?flua.get_im_data`.
 
 ## Tutorial and Example Jupyter notebooks: 
